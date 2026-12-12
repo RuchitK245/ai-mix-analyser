@@ -1,0 +1,8 @@
+﻿venv/
+.venv/
+Source/
+Tracks/
+*.wav
+*.mp3
+__pycache__/
+.ipynb_checkpoints/

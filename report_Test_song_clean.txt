@@ -1,0 +1,17 @@
+MIX REPORT: Test_song_clean.wav
+Analysed 4 section(s) of up to 30 seconds each.
+
+Overall verdict: CLEAN
+Confidence: 59% (moderate confidence)
+Sections where this was the top call: 2 of 4
+Also some signs of: MUDDY (too much low-mid energy) (26%)
+
+What was measured
+- Low-mid energy (150-500 Hz): 18% of the sound (typical clean mix 16%), about typical
+- Upper-mid and high energy (3-8 kHz): 25% of the sound (typical clean mix 22%), about typical
+- Bass stereo width (side vs centre below 150 Hz): 0.011 (typical clean mix 0.014), about typical
+
+What to try
+No clear problem detected. Check it against a reference track to be sure.
+
+Note: this tool checks for three problems (muddy, harsh, bass too wide). It was trained on 14 songs with artificially created damage, so treat it as a guide, not a verdict.
